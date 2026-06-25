@@ -1,0 +1,17 @@
+{
+  "evidencia_id": "CBRS002016",
+  "demanda": "DN001",
+  "referencia": {
+    "nome": "JOAO SILVA",
+    "cpf": "123.456.789-00",
+    "rg": "1234567",
+    "conta_contrato": "0000000000",
+    "data_nascimento": "01/01/1980",
+    "consentimento_lgpd": "sim"
+  },
+  "arquivos": {
+    "arquivo_rg": "CBRS002016_rg.jpeg",
+    "arquivo_conta": "CBRS002016_conta.jpeg",
+    "arquivo_proposta": "CBRS002016_proposta.jpeg"
+  }
+}

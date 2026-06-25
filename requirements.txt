@@ -1,0 +1,12 @@
+boto3==1.34.0
+python-dotenv==1.0.1
+pydantic-settings==2.6.1
+pydantic==2.9.2
+rapidfuzz==3.9.0
+Pillow==11.0.0
+pdfplumber==0.11.0
+openpyxl==3.1.2
+langfuse==2.36.0
+loguru==0.7.2
+tenacity==8.3.0
+pytest==8.2.0
